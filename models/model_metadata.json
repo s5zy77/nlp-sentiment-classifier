@@ -1,0 +1,26 @@
+{
+  "model_version": "1.0.0",
+  "random_state": 42,
+  "train_samples": 960,
+  "test_samples": 240,
+  "sentiment_classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "intent_classes": [
+    "billing_issue",
+    "bug_report",
+    "high_escalation",
+    "low",
+    "medium"
+  ],
+  "metrics": {
+    "sentiment_macro_f1": 1.0,
+    "intent_macro_f1": 1.0
+  },
+  "artifacts": {
+    "sentiment_pipeline": "sentiment_pipeline.joblib",
+    "intent_pipeline": "intent_pipeline.joblib"
+  }
+}

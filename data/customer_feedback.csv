@@ -1,0 +1,1201 @@
+ticket_id,feedback_text,sentiment,urgency_intent
+FB-00001,The Audit Log search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00002,"  The analytics chart truncates labels on smaller laptop screens, making it hard to read.  ",negative,medium
+FB-00003,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00004,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00005,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00006,App crashes immediately on iOS 18 whenever I open the CSV Exporter tab after logging in!!,negative,bug_report
+FB-00007,The API Keys search bar takes 8 to 10 seconds to return results whenever we filter by date!!,negative,medium
+FB-00008,  Been using the platform for six months now and uptime has been rock solid.  ,positive,low
+FB-00009,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00010,Can an admin restrict Webhook Builder permissions to read-only for external contractors?,neutral,low
+FB-00011,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00012,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00013,Loving the new Billing Portal! Everything feels noticeably faster since last week's update.,positive,low
+FB-00014,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00015,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00016,Fast response from customer care and clear documentation on Ticket Queue. Five stars.,positive,low
+FB-00017,Data loss emergency: automated backups failed and our live production API Keys table is empty!,negative,high_escalation
+FB-00018,super clean onboarding flow. imported our team workspace without a single hiccup.,positive,low
+FB-00019,  Data loss emergency: automated backups failed and our live production Audit Log table is empty!  ,negative,high_escalation
+FB-00020,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00021,Loving the new Audit Log! Everything feels noticeably faster since last week's update.,positive,low
+FB-00022,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00023,  Where can I download past PDF receipts for accounting audits?  ,neutral,low
+FB-00024,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00025,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00026,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00027,The new sidebar navigation hides Team Permissions behind three extra clicks—please make it pinnable.,negative,medium
+FB-00028,  Mobile push alerts don't clear automatically after reading messages on desktop.  ,negative,medium
+FB-00029,"  Everything works as advertised. No complaints at all, keep up the great engineering!  ",positive,low
+FB-00030,  The new sidebar navigation hides CSV Exporter behind three extra clicks—please make it pinnable.  ,negative,medium
+FB-00031,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00032,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00033,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00034,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00035,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00036,Really appreciate how intuitive the Team Permissions filters are compared to our old tool.,positive,low
+FB-00037,Is there a keyboard shortcut to archive multiple items at once in Analytics Dashboard?,neutral,low
+FB-00038,Really appreciate how intuitive the API Keys filters are compared to our old tool.,positive,low
+FB-00039,Loving the new Ticket Queue! Everything feels noticeably faster since last week's update.,positive,low
+FB-00040,"Not mad, just need to know why invoice #9021 has an extra $120 line item attached.",neutral,billing_issue
+FB-00041,Data loss emergency: automated backups failed and our live production API Keys table is empty!,negative,high_escalation
+FB-00042,  Our whole ops team switched over this month and adoption has been effortless.  ,positive,low
+FB-00043,  How many historical days of audit logs are retained on the Pro tier?  ,neutral,low
+FB-00044,Fast response from customer care and clear documentation on CSV Exporter. Five stars.,positive,low
+FB-00045,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount!!,negative,billing_issue
+FB-00046,Can an admin restrict Audit Log permissions to read-only for external contractors?,neutral,low
+FB-00047,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00048,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-00049,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00050,Memory leak in the desktop client—RAM spikes to 4GB after leaving Analytics Dashboard open for an hour.,negative,bug_report
+FB-00051,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00052,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00053,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request!!,negative,bug_report
+FB-00054,Loving the new Billing Portal! Everything feels noticeably faster since last week's update.,positive,low
+FB-00055,"  the analytics chart truncates labels on smaller laptop screens, making it hard to read.  ",negative,medium
+FB-00056,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-00057,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00058,Shoutout to your support rep Hannah for walking me through Billing Portal in under five minutes.,positive,low
+FB-00059,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00060,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00061,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00062,Is there a keyboard shortcut to archive multiple items at once in API Keys?,neutral,low
+FB-00063,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00064,Shoutout to your support rep Priya for walking me through Audit Log in under five minutes.,positive,low
+FB-00065,Data loss emergency: automated backups failed and our live production Billing Portal table is empty!,negative,high_escalation
+FB-00066,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00067,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00068,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00069,the new sidebar navigation hides billing portal behind three extra clicks—please make it pinnable.,negative,medium
+FB-00070,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00071,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00072,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00073,Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour.,negative,bug_report
+FB-00074,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00075,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00076,"The Audit Log export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00077,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-00078,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00079,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00080,Can someone confirm if the 504 gateway timeout on /v2/webhooks is a known bug right now?,neutral,bug_report
+FB-00081,"I canceled our subscription three days before renewal, yet my card was still billed today.",negative,billing_issue
+FB-00082,Data loss emergency: automated backups failed and our live production Billing Portal table is empty!,negative,high_escalation
+FB-00083,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00084,"The Audit Log export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00085,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00086,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00087,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00088,  Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.  ,positive,low
+FB-00089,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00090,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00091,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00092,Fast response from customer care and clear documentation on Analytics Dashboard. Five stars.,positive,low
+FB-00093,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00094,Really appreciate how intuitive the Billing Portal filters are compared to our old tool.,positive,low
+FB-00095,"Pagination breaks when sorting Audit Log by priority, forcing us to refresh the page.",negative,medium
+FB-00096,great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00097,Loving the new Team Permissions! Everything feels noticeably faster since last week's update.,positive,low
+FB-00098,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-00099,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00100,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00101,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00102,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00103,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00104,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00105,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00106,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00107,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00108,Really appreciate how intuitive the Team Permissions filters are compared to our old tool.,positive,low
+FB-00109,Really appreciate how intuitive the Billing Portal filters are compared to our old tool.,positive,low
+FB-00110,been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00111,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00112,  Please confirm the IP allowlist ranges needed for our corporate firewall.  ,neutral,low
+FB-00113,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00114,Can an admin restrict Ticket Queue permissions to read-only for external contractors?,neutral,low
+FB-00115,Looking for documentation on how to map custom webhook fields to Slack notifications!!,neutral,low
+FB-00116,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00117,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00118,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00119,Data loss emergency: automated backups failed and our live production Audit Log table is empty!,negative,high_escalation
+FB-00120,  Service is down again!! Third outage this quarter!! Moving our team off this platform ASAP!!  ,negative,high_escalation
+FB-00121,  Really appreciate how intuitive the API Keys filters are compared to our old tool.  ,positive,low
+FB-00122,"  Downgraded from Business to Starter last week, yet our account was billed Business rates again.  ",negative,billing_issue
+FB-00123,The Webhook Builder search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00124,"The CSV Exporter export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00125,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00126,"Pagination breaks when sorting Audit Log by priority, forcing us to refresh the page.",negative,medium
+FB-00127,The new sidebar navigation hides Team Permissions behind three extra clicks—please make it pinnable.,negative,medium
+FB-00128,Shoutout to your support rep Maya for walking me through Webhook Builder in under five minutes.,positive,low
+FB-00129,Is there a keyboard shortcut to archive multiple items at once in Team Permissions?,neutral,low
+FB-00130,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00131,The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.,negative,medium
+FB-00132,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-00133,Uploading attachments larger than 15MB fails silently without showing a size warning!!,negative,medium
+FB-00134,  Session timeouts happen way too frequently; I get logged out every hour while drafting notes!!  ,negative,medium
+FB-00135,Can an admin restrict Audit Log permissions to read-only for external contractors?,neutral,low
+FB-00136,critical bug: clicking save on audit log throws a 500 internal server error and wipes my edits.,negative,bug_report
+FB-00137,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00138,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00139,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00140,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00141,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00142,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00143,The new sidebar navigation hides Audit Log behind three extra clicks—please make it pinnable.,negative,medium
+FB-00144,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00145,super clean onboarding flow. imported our team workspace without a single hiccup.,positive,low
+FB-00146,Shoutout to your support rep Maya for walking me through API Keys in under five minutes.,positive,low
+FB-00147,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00148,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00149,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00150,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00151,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00152,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00153,SECURITY ALERT: Another organization's records appeared briefly in our Ticket Queue view. Escalate immediately!,negative,high_escalation
+FB-00154,Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.,positive,low
+FB-00155,It is frustrating that bulk CSV export still drops custom tags unless we select them manually!!,negative,medium
+FB-00156,Shoutout to your support rep Maya for walking me through API Keys in under five minutes.,positive,low
+FB-00157,"Pagination breaks when sorting Webhook Builder by priority, forcing us to refresh the page.",negative,medium
+FB-00158,Our whole ops team switched over this month and adoption has been effortless!!,positive,low
+FB-00159,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00160,  Service is down again. Third outage this quarter. Moving our team off this platform ASAP.  ,negative,high_escalation
+FB-00161,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00162,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00163,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00164,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00165,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00166,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00167,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00168,"Pagination breaks when sorting Audit Log by priority, forcing us to refresh the page.",negative,medium
+FB-00169,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00170,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00171,Fast response from customer care and clear documentation on Analytics Dashboard. Five stars.,positive,low
+FB-00172,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-00173,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00174,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00175,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00176,Data loss emergency: automated backups failed and our live production Audit Log table is empty!,negative,high_escalation
+FB-00177,  Looking for documentation on how to map custom webhook fields to Slack notifications.  ,neutral,low
+FB-00178,The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.,negative,medium
+FB-00179,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00180,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00181,"  The analytics chart truncates labels on smaller laptop screens, making it hard to read.  ",negative,medium
+FB-00182,Memory leak in the desktop client—RAM spikes to 4GB after leaving Ticket Queue open for an hour.,negative,bug_report
+FB-00183,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-00184,Can an admin restrict Ticket Queue permissions to read-only for external contractors?,neutral,low
+FB-00185,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00186,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00187,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00188,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00189,"The Analytics Dashboard export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00190,Fast response from customer care and clear documentation on Team Permissions. Five stars.,positive,low
+FB-00191,The new sidebar navigation hides Billing Portal behind three extra clicks—please make it pinnable.,negative,medium
+FB-00192,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00193,The Webhook Builder search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00194,the webhook builder search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00195,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00196,mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00197,  Memory leak in the desktop client—RAM spikes to 4GB after leaving API Keys open for an hour.  ,negative,bug_report
+FB-00198,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00199,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00200,Can someone confirm if the 504 gateway timeout on /v2/webhooks is a known bug right now?,neutral,bug_report
+FB-00201,Fast response from customer care and clear documentation on Audit Log. Five stars.,positive,low
+FB-00202,App crashes immediately on iOS 18 whenever I open the Team Permissions tab after logging in.,negative,bug_report
+FB-00203,Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.,positive,low
+FB-00204,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00205,Shoutout to your support rep Carlos for walking me through CSV Exporter in under five minutes!!,positive,low
+FB-00206,CRITICAL BUG: Clicking Save on Billing Portal throws a 500 Internal Server Error and wipes my edits!!,negative,bug_report
+FB-00207,"Pagination breaks when sorting Analytics Dashboard by priority, forcing us to refresh the page.",negative,medium
+FB-00208,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00209,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00210,CRITICAL BUG: Clicking Save on Audit Log throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00211,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00212,"  Notifications are arriving 20 minutes late today, which is slowing down our triage queue.  ",negative,medium
+FB-00213,The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.,negative,medium
+FB-00214,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00215,Shoutout to your support rep Carlos for walking me through Audit Log in under five minutes.,positive,low
+FB-00216,Looking for documentation on how to map custom webhook fields to Slack notifications!!,neutral,low
+FB-00217,  The dark mode contrast update looks crisp and makes late-night triage way easier.  ,positive,low
+FB-00218,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00219,Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour!!,negative,bug_report
+FB-00220,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00221,  Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.  ,negative,bug_report
+FB-00222,Shoutout to your support rep Hannah for walking me through Billing Portal in under five minutes.,positive,low
+FB-00223,session timeouts happen way too frequently; i get logged out every hour while drafting notes.,negative,medium
+FB-00224,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00225,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00226,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00227,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00228,Shoutout to your support rep Priya for walking me through Webhook Builder in under five minutes.,positive,low
+FB-00229,App crashes immediately on iOS 18 whenever I open the Webhook Builder tab after logging in.,negative,bug_report
+FB-00230,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00231,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00232,really appreciate how intuitive the api keys filters are compared to our old tool.,positive,low
+FB-00233,Shoutout to your support rep Carlos for walking me through Ticket Queue in under five minutes.,positive,low
+FB-00234,The API Keys search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00235,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00236,  Please confirm the IP allowlist ranges needed for our corporate firewall.  ,neutral,low
+FB-00237,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00238,  Can an admin restrict Analytics Dashboard permissions to read-only for external contractors?  ,neutral,low
+FB-00239,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00240,Can someone confirm if the 504 gateway timeout on /v2/webhooks is a known bug right now?,neutral,bug_report
+FB-00241,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00242,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00243,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00244,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00245,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00246,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00247,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00248,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00249,Really appreciate how intuitive the Audit Log filters are compared to our old tool.,positive,low
+FB-00250,Really appreciate how intuitive the Team Permissions filters are compared to our old tool.,positive,low
+FB-00251,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00252,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00253,Checking whether your annual plan includes SSO or if that requires Enterprise!!,neutral,low
+FB-00254,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00255,broken oauth callback url when signing in with microsoft entra id; returns `invalid_state`.,negative,bug_report
+FB-00256,shoutout to your support rep liam for walking me through billing portal in under five minutes.,positive,low
+FB-00257,broken oauth callback url when signing in with microsoft entra id; returns `invalid_state`.,negative,bug_report
+FB-00258,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00259,"The Webhook Builder export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00260,Looking for documentation on how to map custom webhook fields to Slack notifications!!,neutral,low
+FB-00261,Uploading attachments larger than 15MB fails silently without showing a size warning!!,negative,medium
+FB-00262,The Team Permissions search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00263,  The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.  ,negative,medium
+FB-00264,  PRODUCTION OUTAGE: Entire workspace is down with 503 errors for 45 minutes—our SLA is breached!  ,negative,high_escalation
+FB-00265,can an admin restrict audit log permissions to read-only for external contractors?,neutral,low
+FB-00266,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00267,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00268,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00269,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00270,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00271,Is there a keyboard shortcut to archive multiple items at once in Team Permissions?,neutral,low
+FB-00272,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00273,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00274,  How many historical days of audit logs are retained on the Pro tier?  ,neutral,low
+FB-00275,It is frustrating that bulk CSV export still drops custom tags unless we select them manually!!,negative,medium
+FB-00276,Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.,positive,low
+FB-00277,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00278,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00279,Loving the new Webhook Builder! Everything feels noticeably faster since last week's update.,positive,low
+FB-00280,"love the product overall, however our card was charged twice today and nobody answered chat.",negative,billing_issue
+FB-00281,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00282,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00283,been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00284,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00285,Fast response from customer care and clear documentation on Audit Log. Five stars.,positive,low
+FB-00286,Shoutout to your support rep Liam for walking me through API Keys in under five minutes.,positive,low
+FB-00287,  The dark mode contrast update looks crisp and makes late-night triage way easier.  ,positive,low
+FB-00288,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00289,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00290,Really appreciate how intuitive the Analytics Dashboard filters are compared to our old tool.,positive,low
+FB-00291,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00292,"  The analytics chart truncates labels on smaller laptop screens, making it hard to read.  ",negative,medium
+FB-00293,Legal & compliance breach risk: GDPR deletion requests are not purging user PII from exports. Urgent escalation required.,negative,high_escalation
+FB-00294,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00295,Shoutout to your support rep Priya for walking me through Webhook Builder in under five minutes.,positive,low
+FB-00296,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00297,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00298,Fast response from customer care and clear documentation on Webhook Builder. Five stars.,positive,low
+FB-00299,Uploading attachments larger than 15MB fails silently without showing a size warning!!,negative,medium
+FB-00300,Memory leak in the desktop client—RAM spikes to 4GB after leaving Team Permissions open for an hour.,negative,bug_report
+FB-00301,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00302,  csv importer crashes with `unicodedecodeerror` even on standard utf-8 files.  ,negative,bug_report
+FB-00303,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00304,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00305,Can an admin restrict Team Permissions permissions to read-only for external contractors?,neutral,low
+FB-00306,Loving the new Audit Log! Everything feels noticeably faster since last week's update.,positive,low
+FB-00307,SECURITY ALERT: Another organization's records appeared briefly in our Billing Portal view. Escalate immediately!,negative,high_escalation
+FB-00308,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00309,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00310,Really appreciate how intuitive the API Keys filters are compared to our old tool.,positive,low
+FB-00311,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00312,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00313,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00314,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00315,  fast response from customer care and clear documentation on ticket queue. five stars.  ,positive,low
+FB-00316,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00317,Fast response from customer care and clear documentation on Billing Portal. Five stars.,positive,low
+FB-00318,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00319,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00320,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00321,session timeouts happen way too frequently; i get logged out every hour while drafting notes.,negative,medium
+FB-00322,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00323,please confirm the ip allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00324,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00325,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00326,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00327,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00328,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00329,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00330,Great improvements on the mobile layout—much easier to review tickets on the go!!,positive,low
+FB-00331,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00332,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00333,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00334,uploading attachments larger than 15mb fails silently without showing a size warning.,negative,medium
+FB-00335,"The Analytics Dashboard export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00336,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00337,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00338,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00339,The Webhook Builder search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00340,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00341,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00342,All customer records disappeared after the migration script ran. Need an executive engineer right now!,negative,high_escalation
+FB-00343,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00344,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00345,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00346,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00347,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00348,  Syncing with Google Calendar occasionally duplicates recurring events on Mondays.  ,negative,medium
+FB-00349,The new sidebar navigation hides Analytics Dashboard behind three extra clicks—please make it pinnable!!,negative,medium
+FB-00350,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00351,Fast response from customer care and clear documentation on Team Permissions. Five stars.,positive,low
+FB-00352,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00353,The new sidebar navigation hides Team Permissions behind three extra clicks—please make it pinnable.,negative,medium
+FB-00354,Really appreciate how intuitive the Billing Portal filters are compared to our old tool.,positive,low
+FB-00355,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00356,"The API Keys export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00357,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00358,  Session timeouts happen way too frequently; I get logged out every hour while drafting notes.  ,negative,medium
+FB-00359,  Shoutout to your support rep Carlos for walking me through Analytics Dashboard in under five minutes.  ,positive,low
+FB-00360,"  Oh great, another 'improvement' that broke CSV exports right before board reporting. Thanks a lot.  ",negative,bug_report
+FB-00361,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00362,"Pagination breaks when sorting Billing Portal by priority, forcing us to refresh the page.",negative,medium
+FB-00363,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00364,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00365,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00366,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00367,"I canceled our subscription three days before renewal, yet my card was still billed today.",negative,billing_issue
+FB-00368,we were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00369,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00370,"The Analytics Dashboard export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00371,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00372,The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.,negative,medium
+FB-00373,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00374,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00375,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00376,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00377,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00378,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00379,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00380,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00381,Loving the new Team Permissions! Everything feels noticeably faster since last week's update.,positive,low
+FB-00382,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00383,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00384,Great improvements on the mobile layout—much easier to review tickets on the go!!,positive,low
+FB-00385,  Can an admin restrict Team Permissions permissions to read-only for external contractors?  ,neutral,low
+FB-00386,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00387,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00388,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00389,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00390,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00391,The Analytics Dashboard search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00392,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00393,"everything works as advertised. no complaints at all, keep up the great engineering!",positive,low
+FB-00394,"downgraded from business to starter last week, yet our account was billed business rates again.",negative,billing_issue
+FB-00395,"  Everything works as advertised. No complaints at all, keep up the great engineering!  ",positive,low
+FB-00396,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00397,Fast response from customer care and clear documentation on Audit Log. Five stars.,positive,low
+FB-00398,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00399,Shoutout to your support rep Maya for walking me through Analytics Dashboard in under five minutes.,positive,low
+FB-00400,  service is down again. third outage this quarter. moving our team off this platform asap.  ,negative,high_escalation
+FB-00401,Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.,positive,low
+FB-00402,App crashes immediately on iOS 18 whenever I open the Analytics Dashboard tab after logging in.,negative,bug_report
+FB-00403,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00404,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00405,Data loss emergency: automated backups failed and our live production Webhook Builder table is empty!,negative,high_escalation
+FB-00406,Fast response from customer care and clear documentation on Team Permissions. Five stars.,positive,low
+FB-00407,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00408,"The analytics chart truncates labels on smaller laptop screens, making it hard to read!!",negative,medium
+FB-00409,fast response from customer care and clear documentation on ticket queue. five stars.,positive,low
+FB-00410,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00411,Fast response from customer care and clear documentation on Ticket Queue. Five stars.,positive,low
+FB-00412,Shoutout to your support rep Priya for walking me through CSV Exporter in under five minutes.,positive,low
+FB-00413,"  Pagination breaks when sorting Billing Portal by priority, forcing us to refresh the page!!  ",negative,medium
+FB-00414,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00415,how many historical days of audit logs are retained on the pro tier?,neutral,low
+FB-00416,fast response from customer care and clear documentation on billing portal. five stars.,positive,low
+FB-00417,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00418,Really appreciate how intuitive the Webhook Builder filters are compared to our old tool.,positive,low
+FB-00419,Shoutout to your support rep Priya for walking me through Billing Portal in under five minutes.,positive,low
+FB-00420,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00421,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00422,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00423,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00424,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00425,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00426,CRITICAL BUG: Clicking Save on API Keys throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00427,App crashes immediately on iOS 18 whenever I open the Ticket Queue tab after logging in.,negative,bug_report
+FB-00428,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00429,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00430,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00431,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00432,The Ticket Queue search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00433,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00434,The new sidebar navigation hides API Keys behind three extra clicks—please make it pinnable.,negative,medium
+FB-00435,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00436,Shoutout to your support rep Devon for walking me through CSV Exporter in under five minutes.,positive,low
+FB-00437,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00438,syncing with google calendar occasionally duplicates recurring events on mondays.,negative,medium
+FB-00439,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00440,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00441,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00442,the dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00443,fast response from customer care and clear documentation on ticket queue. five stars.,positive,low
+FB-00444,Our whole ops team switched over this month and adoption has been effortless!!,positive,low
+FB-00445,Great improvements on the mobile layout—much easier to review tickets on the go!!,positive,low
+FB-00446,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00447,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00448,App crashes immediately on iOS 18 whenever I open the Webhook Builder tab after logging in!!,negative,bug_report
+FB-00449,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00450,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00451,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00452,CRITICAL BUG: Clicking Save on Billing Portal throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00453,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00454,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00455,Loving the new Audit Log! Everything feels noticeably faster since last week's update.,positive,low
+FB-00456,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00457,"  Everything works as advertised. No complaints at all, keep up the great engineering!  ",positive,low
+FB-00458,"The analytics chart truncates labels on smaller laptop screens, making it hard to read!!",negative,medium
+FB-00459,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00460,Shoutout to your support rep Liam for walking me through Team Permissions in under five minutes.,positive,low
+FB-00461,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00462,CRITICAL BUG: Clicking Save on Billing Portal throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00463,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00464,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00465,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00466,The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.,negative,medium
+FB-00467,"Pagination breaks when sorting API Keys by priority, forcing us to refresh the page.",negative,medium
+FB-00468,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00469,All customer records disappeared after the migration script ran!! Need an executive engineer right now!,negative,high_escalation
+FB-00470,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00471,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00472,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00473,The dark mode contrast update looks crisp and makes late-night triage way easier!!,positive,low
+FB-00474,Is there a keyboard shortcut to archive multiple items at once in Ticket Queue?,neutral,low
+FB-00475,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout!!,negative,billing_issue
+FB-00476,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00477,  The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable!!  ,negative,medium
+FB-00478,Shoutout to your support rep Hannah for walking me through Webhook Builder in under five minutes.,positive,low
+FB-00479,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00480,"Love the product overall, HOWEVER our card was charged twice today and nobody answered chat.",negative,billing_issue
+FB-00481,Shoutout to your support rep Priya for walking me through CSV Exporter in under five minutes.,positive,low
+FB-00482,  Where can I download past PDF receipts for accounting audits?  ,neutral,low
+FB-00483,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00484,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00485,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00486,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00487,The Audit Log search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00488,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00489,  Do you have an official Terraform provider or is configuration strictly via REST API?  ,neutral,low
+FB-00490,Can an admin restrict Webhook Builder permissions to read-only for external contractors?,neutral,low
+FB-00491,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00492,Shoutout to your support rep Priya for walking me through Analytics Dashboard in under five minutes.,positive,low
+FB-00493,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00494,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00495,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00496,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00497,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00498,"The CSV Exporter export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00499,the dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00500,Really appreciate how intuitive the Billing Portal filters are compared to our old tool.,positive,low
+FB-00501,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00502,  We were double-charged $490 on our corporate card this month after switching to annual billing!  ,negative,billing_issue
+FB-00503,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00504,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00505,"  I canceled our subscription three days before renewal, yet my card was still billed today.  ",negative,billing_issue
+FB-00506,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00507,Loving the new Ticket Queue! Everything feels noticeably faster since last week's update.,positive,low
+FB-00508,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00509,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-00510,Really appreciate how intuitive the Audit Log filters are compared to our old tool.,positive,low
+FB-00511,"The Audit Log export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00512,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00513,webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00514,The Billing Portal search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00515,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00516,  Is there a keyboard shortcut to archive multiple items at once in Webhook Builder?  ,neutral,low
+FB-00517,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00518,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00519,Fast response from customer care and clear documentation on Analytics Dashboard. Five stars.,positive,low
+FB-00520,"Not mad, just need to know why invoice #9021 has an extra $120 line item attached.",neutral,billing_issue
+FB-00521,  Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.  ,negative,bug_report
+FB-00522,Fast response from customer care and clear documentation on CSV Exporter!! Five stars!!,positive,low
+FB-00523,Shoutout to your support rep Liam for walking me through Billing Portal in under five minutes.,positive,low
+FB-00524,App crashes immediately on iOS 18 whenever I open the Webhook Builder tab after logging in.,negative,bug_report
+FB-00525,The new sidebar navigation hides Billing Portal behind three extra clicks—please make it pinnable!!,negative,medium
+FB-00526,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00527,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00528,where can i download past pdf receipts for accounting audits?,neutral,low
+FB-00529,"The Ticket Queue export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00530,  fast response from customer care and clear documentation on audit log. five stars.  ,positive,low
+FB-00531,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00532,Loving the new API Keys! Everything feels noticeably faster since last week's update.,positive,low
+FB-00533,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00534,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00535,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00536,Is there a keyboard shortcut to archive multiple items at once in CSV Exporter?,neutral,low
+FB-00537,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00538,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00539,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00540,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00541,SECURITY ALERT: Another organization's records appeared briefly in our CSV Exporter view. Escalate immediately!,negative,high_escalation
+FB-00542,CRITICAL BUG: Clicking Save on Team Permissions throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00543,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00544,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00545,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00546,Loving the new Team Permissions! Everything feels noticeably faster since last week's update.,positive,low
+FB-00547,Fast response from customer care and clear documentation on Team Permissions. Five stars.,positive,low
+FB-00548,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00549,Shoutout to your support rep Maya for walking me through Billing Portal in under five minutes.,positive,low
+FB-00550,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00551,"Pagination breaks when sorting API Keys by priority, forcing us to refresh the page.",negative,medium
+FB-00552,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00553,  Please confirm the IP allowlist ranges needed for our corporate firewall.  ,neutral,low
+FB-00554,uploading attachments larger than 15mb fails silently without showing a size warning.,negative,medium
+FB-00555,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-00556,  Great improvements on the mobile layout—much easier to review tickets on the go.  ,positive,low
+FB-00557,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00558,been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00559,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00560,Service is down again!! Third outage this quarter!! Moving our team off this platform ASAP!!,negative,high_escalation
+FB-00561,two-factor authentication loop: entering valid totp codes redirects right back to login.,negative,bug_report
+FB-00562,great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00563,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00564,fast response from customer care and clear documentation on api keys. five stars.,positive,low
+FB-00565,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately!!,positive,low
+FB-00566,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00567,  fast response from customer care and clear documentation on api keys. five stars.  ,positive,low
+FB-00568,The dark mode contrast update looks crisp and makes late-night triage way easier!!,positive,low
+FB-00569,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00570,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00571,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00572,does the api rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00573,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00574,Loving the new Ticket Queue! Everything feels noticeably faster since last week's update.,positive,low
+FB-00575,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00576,CRITICAL BUG: Clicking Save on Webhook Builder throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00577,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle!!,negative,billing_issue
+FB-00578,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00579,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00580,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00581,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00582,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00583,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00584,The Webhook Builder search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00585,"Pagination breaks when sorting Analytics Dashboard by priority, forcing us to refresh the page.",negative,medium
+FB-00586,  Our whole ops team switched over this month and adoption has been effortless.  ,positive,low
+FB-00587,Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour.,negative,bug_report
+FB-00588,The new sidebar navigation hides Webhook Builder behind three extra clicks—please make it pinnable.,negative,medium
+FB-00589,Memory leak in the desktop client—RAM spikes to 4GB after leaving Ticket Queue open for an hour.,negative,bug_report
+FB-00590,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00591,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00592,CRITICAL BUG: Clicking Save on Webhook Builder throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00593,Loving the new API Keys! Everything feels noticeably faster since last week's update.,positive,low
+FB-00594,Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.,positive,low
+FB-00595,Really appreciate how intuitive the API Keys filters are compared to our old tool.,positive,low
+FB-00596,Can an admin restrict Webhook Builder permissions to read-only for external contractors?,neutral,low
+FB-00597,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00598,"The Team Permissions export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00599,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00600,Can someone confirm if the 504 gateway timeout on /v2/webhooks is a known bug right now?,neutral,bug_report
+FB-00601,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00602,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00603,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00604,  Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour!!  ,negative,bug_report
+FB-00605,Legal & compliance breach risk: GDPR deletion requests are not purging user PII from exports. Urgent escalation required.,negative,high_escalation
+FB-00606,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00607,Fast response from customer care and clear documentation on Ticket Queue. Five stars.,positive,low
+FB-00608,Really appreciate how intuitive the Audit Log filters are compared to our old tool.,positive,low
+FB-00609,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00610,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00611,"The analytics chart truncates labels on smaller laptop screens, making it hard to read!!",negative,medium
+FB-00612,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00613,"The Audit Log export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00614,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00615,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00616,csv importer crashes with `unicodedecodeerror` even on standard utf-8 files.,negative,bug_report
+FB-00617,"The Billing Portal export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00618,  SECURITY ALERT: Another organization's records appeared briefly in our Billing Portal view. Escalate immediately!  ,negative,high_escalation
+FB-00619,super clean onboarding flow. imported our team workspace without a single hiccup.,positive,low
+FB-00620,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00621,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00622,"  Everything works as advertised. No complaints at all, keep up the great engineering!  ",positive,low
+FB-00623,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00624,Our whole ops team switched over this month and adoption has been effortless!!,positive,low
+FB-00625,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00626,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00627,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00628,CRITICAL BUG: Clicking Save on Team Permissions throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00629,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00630,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00631,Shoutout to your support rep Maya for walking me through Analytics Dashboard in under five minutes.,positive,low
+FB-00632,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00633,The Audit Log search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00634,Fast response from customer care and clear documentation on Webhook Builder. Five stars.,positive,low
+FB-00635,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00636,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00637,Really appreciate how intuitive the Team Permissions filters are compared to our old tool.,positive,low
+FB-00638,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00639,Shoutout to your support rep Devon for walking me through CSV Exporter in under five minutes.,positive,low
+FB-00640,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00641,Really appreciate how intuitive the Analytics Dashboard filters are compared to our old tool.,positive,low
+FB-00642,  Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.  ,negative,bug_report
+FB-00643,The Analytics Dashboard search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00644,Just verifying if CSV imports support UTF-8 characters with accents!!,neutral,low
+FB-00645,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00646,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00647,SECURITY ALERT: Another organization's records appeared briefly in our CSV Exporter view. Escalate immediately!,negative,high_escalation
+FB-00648,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00649,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00650,  Is there a keyboard shortcut to archive multiple items at once in CSV Exporter?  ,neutral,low
+FB-00651,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00652,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00653,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00654,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00655,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00656,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00657,Really appreciate how intuitive the API Keys filters are compared to our old tool!!,positive,low
+FB-00658,"notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00659,Memory leak in the desktop client—RAM spikes to 4GB after leaving Team Permissions open for an hour.,negative,bug_report
+FB-00660,Is there a keyboard shortcut to archive multiple items at once in Team Permissions?,neutral,low
+FB-00661,Syncing with Google Calendar occasionally duplicates recurring events on Mondays!!,negative,medium
+FB-00662,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00663,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00664,Looking for documentation on how to map custom webhook fields to Slack notifications!!,neutral,low
+FB-00665,"  The Billing Portal export saved me at least two hours on my weekly reporting today, thank you!  ",positive,low
+FB-00666,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00667,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00668,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00669,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00670,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00671,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00672,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00673,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00674,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00675,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00676,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00677,super clean onboarding flow. imported our team workspace without a single hiccup.,positive,low
+FB-00678,Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour.,negative,bug_report
+FB-00679,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00680,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00681,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00682,The Ticket Queue search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00683,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00684,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00685,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00686,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00687,Loving the new Ticket Queue! Everything feels noticeably faster since last week's update.,positive,low
+FB-00688,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00689,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00690,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00691,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00692,Can an admin restrict Team Permissions permissions to read-only for external contractors?,neutral,low
+FB-00693,Fast response from customer care and clear documentation on API Keys. Five stars.,positive,low
+FB-00694,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00695,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-00696,App crashes immediately on iOS 18 whenever I open the Ticket Queue tab after logging in.,negative,bug_report
+FB-00697,"tax/vat number was added to our billing profile, but the latest receipt still charged 20% vat.",negative,billing_issue
+FB-00698,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00699,Is there a keyboard shortcut to archive multiple items at once in CSV Exporter?,neutral,low
+FB-00700,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00701,  Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.  ,negative,high_escalation
+FB-00702,the csv exporter search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00703,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00704,Can an admin restrict Analytics Dashboard permissions to read-only for external contractors?,neutral,low
+FB-00705,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00706,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00707,  Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.  ,positive,low
+FB-00708,"The Webhook Builder export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00709,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00710,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00711,  Fast response from customer care and clear documentation on Ticket Queue. Five stars.  ,positive,low
+FB-00712,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00713,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00714,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00715,Shoutout to your support rep Maya for walking me through Audit Log in under five minutes.,positive,low
+FB-00716,All customer records disappeared after the migration script ran. Need an executive engineer right now!,negative,high_escalation
+FB-00717,The new sidebar navigation hides Billing Portal behind three extra clicks—please make it pinnable.,negative,medium
+FB-00718,Fast response from customer care and clear documentation on Webhook Builder. Five stars.,positive,low
+FB-00719,SECURITY ALERT: Another organization's records appeared briefly in our Analytics Dashboard view. Escalate immediately!,negative,high_escalation
+FB-00720,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00721,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00722,"  Everything works as advertised. No complaints at all, keep up the great engineering!  ",positive,low
+FB-00723,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00724,The Analytics Dashboard search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00725,Loving the new Audit Log! Everything feels noticeably faster since last week's update.,positive,low
+FB-00726,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00727,  Session timeouts happen way too frequently; I get logged out every hour while drafting notes.  ,negative,medium
+FB-00728,Is there a keyboard shortcut to archive multiple items at once in Team Permissions?,neutral,low
+FB-00729,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00730,legal & compliance breach risk: gdpr deletion requests are not purging user pii from exports. urgent escalation required.,negative,high_escalation
+FB-00731,been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00732,"Tax/VAT number was added to our billing profile, but the latest receipt still charged 20% VAT.",negative,billing_issue
+FB-00733,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00734,Memory leak in the desktop client—RAM spikes to 4GB after leaving Webhook Builder open for an hour.,negative,bug_report
+FB-00735,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00736,  Can an admin restrict API Keys permissions to read-only for external contractors?  ,neutral,low
+FB-00737,"downgraded from business to starter last week, yet our account was billed business rates again.",negative,billing_issue
+FB-00738,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00739,"Pagination breaks when sorting Billing Portal by priority, forcing us to refresh the page!!",negative,medium
+FB-00740,  Do you have an official Terraform provider or is configuration strictly via REST API?  ,neutral,low
+FB-00741,  Fast response from customer care and clear documentation on Webhook Builder. Five stars.  ,positive,low
+FB-00742,Is there a keyboard shortcut to archive multiple items at once in Webhook Builder?,neutral,low
+FB-00743,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00744,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-00745,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00746,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00747,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00748,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00749,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00750,The Ticket Queue search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00751,"Pagination breaks when sorting Team Permissions by priority, forcing us to refresh the page.",negative,medium
+FB-00752,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00753,Shoutout to your support rep Hannah for walking me through Audit Log in under five minutes.,positive,low
+FB-00754,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00755,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00756,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00757,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00758,Can an admin restrict API Keys permissions to read-only for external contractors?,neutral,low
+FB-00759,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files!!,negative,bug_report
+FB-00760,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00761,Can an admin restrict Analytics Dashboard permissions to read-only for external contractors?,neutral,low
+FB-00762,  Webhook payload is sending null for `user_id` since v2.14 deployed this morning.  ,negative,bug_report
+FB-00763,Shoutout to your support rep Devon for walking me through Analytics Dashboard in under five minutes.,positive,low
+FB-00764,"  The analytics chart truncates labels on smaller laptop screens, making it hard to read.  ",negative,medium
+FB-00765,webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00766,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00767,uploading attachments larger than 15mb fails silently without showing a size warning.,negative,medium
+FB-00768,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00769,do you have an official terraform provider or is configuration strictly via rest api?,neutral,low
+FB-00770,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00771,The new sidebar navigation hides API Keys behind three extra clicks—please make it pinnable.,negative,medium
+FB-00772,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00773,Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour.,negative,bug_report
+FB-00774,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00775,api endpoint `/v2/reports` is returning http 502 bad gateway on every get request.,negative,bug_report
+FB-00776,Legal & compliance breach risk: GDPR deletion requests are not purging user PII from exports. Urgent escalation required.,negative,high_escalation
+FB-00777,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00778,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00779,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00780,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00781,"The Team Permissions export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00782,shoutout to your support rep hannah for walking me through api keys in under five minutes.,positive,low
+FB-00783,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-00784,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00785,"The Webhook Builder export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00786,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00787,  Checking whether your annual plan includes SSO or if that requires Enterprise.  ,neutral,low
+FB-00788,Fast response from customer care and clear documentation on CSV Exporter. Five stars.,positive,low
+FB-00789,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00790,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00791,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00792,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00793,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00794,Is there a keyboard shortcut to archive multiple items at once in Webhook Builder?,neutral,low
+FB-00795,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00796,Shoutout to your support rep Maya for walking me through Webhook Builder in under five minutes.,positive,low
+FB-00797,App crashes immediately on iOS 18 whenever I open the API Keys tab after logging in.,negative,bug_report
+FB-00798,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-00799,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00800,"Love the product overall, HOWEVER our card was charged twice today and nobody answered chat.",negative,billing_issue
+FB-00801,"  Everything works as advertised. No complaints at all, keep up the great engineering!  ",positive,low
+FB-00802,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00803,do you have an official terraform provider or is configuration strictly via rest api?,neutral,low
+FB-00804,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00805,Really appreciate how intuitive the Billing Portal filters are compared to our old tool.,positive,low
+FB-00806,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00807,"  I canceled our subscription three days before renewal, yet my card was still billed today.  ",negative,billing_issue
+FB-00808,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00809,PRODUCTION OUTAGE: Entire workspace is down with 503 errors for 45 minutes—our SLA is breached!,negative,high_escalation
+FB-00810,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-00811,"everything works as advertised. no complaints at all, keep up the great engineering!",positive,low
+FB-00812,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00813,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00814,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00815,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00816,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00817,been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00818,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00819,The Billing Portal search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00820,  Where can I download past PDF receipts for accounting audits?  ,neutral,low
+FB-00821,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00822,"The CSV Exporter export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00823,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00824,Loving the new Analytics Dashboard! Everything feels noticeably faster since last week's update.,positive,low
+FB-00825,  Really appreciate how intuitive the Analytics Dashboard filters are compared to our old tool!!  ,positive,low
+FB-00826,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00827,broken oauth callback url when signing in with microsoft entra id; returns `invalid_state`.,negative,bug_report
+FB-00828,Really appreciate how intuitive the Webhook Builder filters are compared to our old tool.,positive,low
+FB-00829,Is there a keyboard shortcut to archive multiple items at once in CSV Exporter?,neutral,low
+FB-00830,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00831,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00832,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00833,  The dark mode contrast update looks crisp and makes late-night triage way easier.  ,positive,low
+FB-00834,"  Notifications are arriving 20 minutes late today, which is slowing down our triage queue.  ",negative,medium
+FB-00835,  app crashes immediately on ios 18 whenever i open the ticket queue tab after logging in.  ,negative,bug_report
+FB-00836,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00837,wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-00838,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00839,  Wondering if there is a public roadmap item for custom dashboard widgets.  ,neutral,low
+FB-00840,Service is down again. Third outage this quarter. Moving our team off this platform ASAP.,negative,high_escalation
+FB-00841,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-00842,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00843,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-00844,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00845,The Billing Portal search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-00846,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00847,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00848,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00849,  Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.  ,negative,billing_issue
+FB-00850,"Pagination breaks when sorting API Keys by priority, forcing us to refresh the page.",negative,medium
+FB-00851,"The CSV Exporter export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00852,checking whether your annual plan includes sso or if that requires enterprise.,neutral,low
+FB-00853,card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00854,please confirm the ip allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00855,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00856,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00857,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00858,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-00859,Fast response from customer care and clear documentation on API Keys. Five stars.,positive,low
+FB-00860,All customer records disappeared after the migration script ran. Need an executive engineer right now!,negative,high_escalation
+FB-00861,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00862,  really appreciate how intuitive the api keys filters are compared to our old tool.  ,positive,low
+FB-00863,loving the new webhook builder! everything feels noticeably faster since last week's update.,positive,low
+FB-00864,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00865,do you have an official terraform provider or is configuration strictly via rest api?,neutral,low
+FB-00866,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00867,do you have an official terraform provider or is configuration strictly via rest api?,neutral,low
+FB-00868,  Just verifying if CSV imports support UTF-8 characters with accents.  ,neutral,low
+FB-00869,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00870,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-00871,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00872,Loving the new Billing Portal! Everything feels noticeably faster since last week's update.,positive,low
+FB-00873,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00874,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00875,  Great improvements on the mobile layout—much easier to review tickets on the go.  ,positive,low
+FB-00876,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00877,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00878,please confirm the ip allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00879,Fast response from customer care and clear documentation on CSV Exporter. Five stars.,positive,low
+FB-00880,"Not mad, just need to know why invoice #9021 has an extra $120 line item attached.",neutral,billing_issue
+FB-00881,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00882,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00883,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00884,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00885,Really appreciate how intuitive the Analytics Dashboard filters are compared to our old tool.,positive,low
+FB-00886,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00887,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00888,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00889,Really appreciate how intuitive the Analytics Dashboard filters are compared to our old tool.,positive,low
+FB-00890,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00891,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00892,"  The API Keys export saved me at least two hours on my weekly reporting today, thank you!  ",positive,low
+FB-00893,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00894,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00895,Data loss emergency: automated backups failed and our live production Audit Log table is empty!,negative,high_escalation
+FB-00896,We were double-charged $490 on our corporate card this month after switching to annual billing!,negative,billing_issue
+FB-00897,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00898,The new sidebar navigation hides Ticket Queue behind three extra clicks—please make it pinnable.,negative,medium
+FB-00899,Fast response from customer care and clear documentation on Billing Portal. Five stars.,positive,low
+FB-00900,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00901,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00902,Shoutout to your support rep Liam for walking me through CSV Exporter in under five minutes.,positive,low
+FB-00903,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00904,Memory leak in the desktop client—RAM spikes to 4GB after leaving Webhook Builder open for an hour!!,negative,bug_report
+FB-00905,Memory leak in the desktop client—RAM spikes to 4GB after leaving Team Permissions open for an hour.,negative,bug_report
+FB-00906,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00907,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00908,Loving the new Ticket Queue! Everything feels noticeably faster since last week's update.,positive,low
+FB-00909,the dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00910,Data loss emergency: automated backups failed and our live production API Keys table is empty!,negative,high_escalation
+FB-00911,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00912,Fast response from customer care and clear documentation on Analytics Dashboard!! Five stars!!,positive,low
+FB-00913,promo code `launch20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-00914,CRITICAL BUG: Clicking Save on Team Permissions throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00915,Memory leak in the desktop client—RAM spikes to 4GB after leaving API Keys open for an hour.,negative,bug_report
+FB-00916,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00917,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00918,just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00919,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-00920,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-00921,Shoutout to your support rep Devon for walking me through API Keys in under five minutes.,positive,low
+FB-00922,  How many historical days of audit logs are retained on the Pro tier?  ,neutral,low
+FB-00923,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00924,"Pagination breaks when sorting Audit Log by priority, forcing us to refresh the page.",negative,medium
+FB-00925,  Super clean onboarding flow. Imported our team workspace without a single hiccup.  ,positive,low
+FB-00926,CRITICAL BUG: Clicking Save on API Keys throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-00927,Really appreciate how intuitive the Team Permissions filters are compared to our old tool.,positive,low
+FB-00928,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-00929,The new sidebar navigation hides Analytics Dashboard behind three extra clicks—please make it pinnable.,negative,medium
+FB-00930,  Loving the new Audit Log! Everything feels noticeably faster since last week's update.  ,positive,low
+FB-00931,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-00932,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00933,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00934,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00935,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00936,Fast response from customer care and clear documentation on CSV Exporter. Five stars.,positive,low
+FB-00937,Memory leak in the desktop client—RAM spikes to 4GB after leaving Ticket Queue open for an hour.,negative,bug_report
+FB-00938,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00939,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-00940,"the analytics dashboard export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00941,"the ticket queue export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-00942,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00943,Memory leak in the desktop client—RAM spikes to 4GB after leaving Audit Log open for an hour.,negative,bug_report
+FB-00944,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00945,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00946,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00947,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00948,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-00949,does the api rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-00950,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-00951,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-00952,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-00953,Memory leak in the desktop client—RAM spikes to 4GB after leaving Team Permissions open for an hour.,negative,bug_report
+FB-00954,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-00955,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-00956,Can an admin restrict Webhook Builder permissions to read-only for external contractors?,neutral,low
+FB-00957,it is frustrating that bulk csv export still drops custom tags unless we select them manually.,negative,medium
+FB-00958,App crashes immediately on iOS 18 whenever I open the Analytics Dashboard tab after logging in.,negative,bug_report
+FB-00959,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-00960,  Thanks for fixing the login crash quickly! Everything is back online and running smoothly.  ,positive,low
+FB-00961,The new sidebar navigation hides Billing Portal behind three extra clicks—please make it pinnable.,negative,medium
+FB-00962,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-00963,Fast response from customer care and clear documentation on CSV Exporter. Five stars.,positive,low
+FB-00964,  Our whole ops team switched over this month and adoption has been effortless.  ,positive,low
+FB-00965,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-00966,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue!!",negative,medium
+FB-00967,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-00968,  The dark mode contrast update looks crisp and makes late-night triage way easier.  ,positive,low
+FB-00969,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00970,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-00971,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-00972,broken oauth callback url when signing in with microsoft entra id; returns `invalid_state`.,negative,bug_report
+FB-00973,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-00974,Shoutout to your support rep Devon for walking me through Ticket Queue in under five minutes.,positive,low
+FB-00975,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-00976,super clean onboarding flow. imported our team workspace without a single hiccup.,positive,low
+FB-00977,"Pagination breaks when sorting Ticket Queue by priority, forcing us to refresh the page.",negative,medium
+FB-00978,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00979,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-00980,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately!!,positive,low
+FB-00981,  CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.  ,negative,bug_report
+FB-00982,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-00983,Fast response from customer care and clear documentation on API Keys. Five stars.,positive,low
+FB-00984,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-00985,Data loss emergency: automated backups failed and our live production Analytics Dashboard table is empty!,negative,high_escalation
+FB-00986,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-00987,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-00988,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-00989,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-00990,Can an admin restrict Ticket Queue permissions to read-only for external contractors?,neutral,low
+FB-00991,loving the new csv exporter! everything feels noticeably faster since last week's update.,positive,low
+FB-00992,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-00993,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-00994,  Can an admin restrict Team Permissions permissions to read-only for external contractors?  ,neutral,low
+FB-00995,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-00996,Can an admin restrict Analytics Dashboard permissions to read-only for external contractors?,neutral,low
+FB-00997,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-00998,memory leak in the desktop client—ram spikes to 4gb after leaving api keys open for an hour.,negative,bug_report
+FB-00999,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-01000,"Not mad, just need to know why invoice #9021 has an extra $120 line item attached.",neutral,billing_issue
+FB-01001,Is there a keyboard shortcut to archive multiple items at once in API Keys?,neutral,low
+FB-01002,"  Pagination breaks when sorting Billing Portal by priority, forcing us to refresh the page.  ",negative,medium
+FB-01003,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-01004,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-01005,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-01006,Been using the platform for six months now and uptime has been rock solid!!,positive,low
+FB-01007,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-01008,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-01009,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-01010,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-01011,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-01012,Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.,positive,low
+FB-01013,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-01014,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-01015,Can an admin restrict Analytics Dashboard permissions to read-only for external contractors?,neutral,low
+FB-01016,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-01017,Fast response from customer care and clear documentation on Ticket Queue. Five stars.,positive,low
+FB-01018,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-01019,"  everything works as advertised. no complaints at all, keep up the great engineering!  ",positive,low
+FB-01020,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-01021,"  The Analytics Dashboard export saved me at least two hours on my weekly reporting today, thank you!  ",positive,low
+FB-01022,  The new sidebar navigation hides CSV Exporter behind three extra clicks—please make it pinnable.  ,negative,medium
+FB-01023,"Pagination breaks when sorting Webhook Builder by priority, forcing us to refresh the page.",negative,medium
+FB-01024,Checking whether your annual plan includes SSO or if that requires Enterprise.,neutral,low
+FB-01025,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-01026,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-01027,Shoutout to your support rep Liam for walking me through API Keys in under five minutes.,positive,low
+FB-01028,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-01029,looking for documentation on how to map custom webhook fields to slack notifications.,neutral,low
+FB-01030,Really appreciate how intuitive the Analytics Dashboard filters are compared to our old tool.,positive,low
+FB-01031,Card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-01032,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-01033,App crashes immediately on iOS 18 whenever I open the Team Permissions tab after logging in.,negative,bug_report
+FB-01034,App crashes immediately on iOS 18 whenever I open the Billing Portal tab after logging in.,negative,bug_report
+FB-01035,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-01036,Memory leak in the desktop client—RAM spikes to 4GB after leaving Team Permissions open for an hour.,negative,bug_report
+FB-01037,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-01038,  The dark mode contrast update looks crisp and makes late-night triage way easier.  ,positive,low
+FB-01039,Fast response from customer care and clear documentation on Team Permissions. Five stars.,positive,low
+FB-01040,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-01041,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-01042,"Pagination breaks when sorting CSV Exporter by priority, forcing us to refresh the page.",negative,medium
+FB-01043,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-01044,super clean onboarding flow. imported our team workspace without a single hiccup.,positive,low
+FB-01045,  The new sidebar navigation hides Webhook Builder behind three extra clicks—please make it pinnable.  ,negative,medium
+FB-01046,Shoutout to your support rep Hannah for walking me through API Keys in under five minutes.,positive,low
+FB-01047,App crashes immediately on iOS 18 whenever I open the CSV Exporter tab after logging in.,negative,bug_report
+FB-01048,"The Ticket Queue export saved me at least two hours on my weekly reporting today, thank you!",positive,low
+FB-01049,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-01050,  Two-factor authentication loop: entering valid TOTP codes redirects right back to login.  ,negative,bug_report
+FB-01051,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-01052,Fast response from customer care and clear documentation on Analytics Dashboard!! Five stars!!,positive,low
+FB-01053,  It is frustrating that bulk CSV export still drops custom tags unless we select them manually!!  ,negative,medium
+FB-01054,Need an urgent refund—charged twice for invoice #INV-8841 due to a payment gateway timeout.,negative,billing_issue
+FB-01055,The new sidebar navigation hides Webhook Builder behind three extra clicks—please make it pinnable.,negative,medium
+FB-01056,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-01057,Legal & compliance breach risk: GDPR deletion requests are not purging user PII from exports. Urgent escalation required.,negative,high_escalation
+FB-01058,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-01059,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-01060,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-01061,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-01062,Mobile push alerts don't clear automatically after reading messages on desktop.,negative,medium
+FB-01063,Loving the new API Keys! Everything feels noticeably faster since last week's update!!,positive,low
+FB-01064,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-01065,Shoutout to your support rep Liam for walking me through Billing Portal in under five minutes!!,positive,low
+FB-01066,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-01067,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-01068,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-01069,Loving the new Analytics Dashboard! Everything feels noticeably faster since last week's update.,positive,low
+FB-01070,Where can I download past PDF receipts for accounting audits?,neutral,low
+FB-01071,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-01072,Two-factor authentication loop: entering valid TOTP codes redirects right back to login.,negative,bug_report
+FB-01073,The new sidebar navigation hides Team Permissions behind three extra clicks—please make it pinnable.,negative,medium
+FB-01074,  Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.  ,negative,billing_issue
+FB-01075,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-01076,App crashes immediately on iOS 18 whenever I open the API Keys tab after logging in.,negative,bug_report
+FB-01077,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-01078,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-01079,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-01080,Thanks for fixing the login crash quickly! Everything is back online and running smoothly.,positive,low
+FB-01081,just verifying if csv imports support utf-8 characters with accents.,neutral,low
+FB-01082,Loving the new Audit Log! Everything feels noticeably faster since last week's update.,positive,low
+FB-01083,Uploading attachments larger than 15MB fails silently without showing a size warning!!,negative,medium
+FB-01084,The Billing Portal search bar takes 8 to 10 seconds to return results whenever we filter by date!!,negative,medium
+FB-01085,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-01086,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-01087,Do you have an official Terraform provider or is configuration strictly via REST API?,neutral,low
+FB-01088,card update failed with 'do not honor' even though our bank confirmed no block exists.,negative,billing_issue
+FB-01089,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-01090,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-01091,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue!!",negative,medium
+FB-01092,Shoutout to your support rep Liam for walking me through CSV Exporter in under five minutes.,positive,low
+FB-01093,Does the API rate limit reset every minute or on a rolling 60-second window?,neutral,low
+FB-01094,"Downgraded from Business to Starter last week, yet our account was billed Business rates again.",negative,billing_issue
+FB-01095,Shoutout to your support rep Liam for walking me through Analytics Dashboard in under five minutes.,positive,low
+FB-01096,Fast response from customer care and clear documentation on Billing Portal. Five stars.,positive,low
+FB-01097,"The analytics chart truncates labels on smaller laptop screens, making it hard to read.",negative,medium
+FB-01098,Webhook payload is sending null for `user_id` since v2.14 deployed this morning.,negative,bug_report
+FB-01099,CRITICAL BUG: Clicking Save on Webhook Builder throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-01100,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-01101,It is frustrating that bulk CSV export still drops custom tags unless we select them manually!!,negative,medium
+FB-01102,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-01103,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-01104,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-01105,really appreciate how intuitive the billing portal filters are compared to our old tool.,positive,low
+FB-01106,All customer records disappeared after the migration script ran. Need an executive engineer right now!,negative,high_escalation
+FB-01107,Uploading attachments larger than 15MB fails silently without showing a size warning.,negative,medium
+FB-01108,Shoutout to your support rep Maya for walking me through API Keys in under five minutes.,positive,low
+FB-01109,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-01110,  The new sidebar navigation hides Team Permissions behind three extra clicks—please make it pinnable.  ,negative,medium
+FB-01111,App crashes immediately on iOS 18 whenever I open the Ticket Queue tab after logging in.,negative,bug_report
+FB-01112,Is there a keyboard shortcut to archive multiple items at once in Billing Portal?,neutral,low
+FB-01113,Can an admin restrict Analytics Dashboard permissions to read-only for external contractors?,neutral,low
+FB-01114,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-01115,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-01116,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-01117,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-01118,Is there a keyboard shortcut to archive multiple items at once in Ticket Queue?,neutral,low
+FB-01119,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-01120,Can someone confirm if the 504 gateway timeout on /v2/webhooks is a known bug right now?,neutral,bug_report
+FB-01121,Fast response from customer care and clear documentation on Audit Log. Five stars.,positive,low
+FB-01122,Loving the new Webhook Builder! Everything feels noticeably faster since last week's update.,positive,low
+FB-01123,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-01124,The CSV Exporter search bar takes 8 to 10 seconds to return results whenever we filter by date.,negative,medium
+FB-01125,Syncing with Google Calendar occasionally duplicates recurring events on Mondays.,negative,medium
+FB-01126,"  Notifications are arriving 20 minutes late today, which is slowing down our triage queue.  ",negative,medium
+FB-01127,Fast response from customer care and clear documentation on Analytics Dashboard. Five stars.,positive,low
+FB-01128,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-01129,PRODUCTION OUTAGE: Entire workspace is down with 503 errors for 45 minutes—our SLA is breached!,negative,high_escalation
+FB-01130,Wondering if there is a public roadmap item for custom dashboard widgets.,neutral,low
+FB-01131,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-01132,fast response from customer care and clear documentation on billing portal. five stars.,positive,low
+FB-01133,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-01134,"Everything works as advertised. No complaints at all, keep up the great engineering!",positive,low
+FB-01135,"  The analytics chart truncates labels on smaller laptop screens, making it hard to read.  ",negative,medium
+FB-01136,CRITICAL BUG: Clicking Save on API Keys throws a 500 Internal Server Error and wipes my edits.,negative,bug_report
+FB-01137,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-01138,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-01139,Shoutout to your support rep Devon for walking me through Ticket Queue in under five minutes.,positive,low
+FB-01140,  Really appreciate how intuitive the Ticket Queue filters are compared to our old tool.  ,positive,low
+FB-01141,Uploading attachments larger than 15MB fails silently without showing a size warning!!,negative,medium
+FB-01142,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-01143,"  The Webhook Builder export saved me at least two hours on my weekly reporting today, thank you!  ",positive,low
+FB-01144,Memory leak in the desktop client—RAM spikes to 4GB after leaving Billing Portal open for an hour.,negative,bug_report
+FB-01145,The new sidebar navigation hides CSV Exporter behind three extra clicks—please make it pinnable.,negative,medium
+FB-01146,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-01147,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-01148,Please confirm the IP allowlist ranges needed for our corporate firewall.,neutral,low
+FB-01149,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-01150,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`!!,negative,bug_report
+FB-01151,Memory leak in the desktop client—RAM spikes to 4GB after leaving Analytics Dashboard open for an hour.,negative,bug_report
+FB-01152,Fast response from customer care and clear documentation on Audit Log. Five stars.,positive,low
+FB-01153,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-01154,Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.,negative,bug_report
+FB-01155,Really appreciate how intuitive the CSV Exporter filters are compared to our old tool.,positive,low
+FB-01156,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-01157,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-01158,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-01159,"Pagination breaks when sorting API Keys by priority, forcing us to refresh the page.",negative,medium
+FB-01160,"Oh great, another 'improvement' that broke CSV exports right before board reporting!! Thanks a lot!!",negative,bug_report
+FB-01161,Super clean onboarding flow. Imported our team workspace without a single hiccup.,positive,low
+FB-01162,Is there a keyboard shortcut to archive multiple items at once in Webhook Builder?,neutral,low
+FB-01163,Fast response from customer care and clear documentation on CSV Exporter. Five stars.,positive,low
+FB-01164,Just verifying if CSV imports support UTF-8 characters with accents.,neutral,low
+FB-01165,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-01166,  Really appreciate how intuitive the Billing Portal filters are compared to our old tool.  ,positive,low
+FB-01167,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-01168,Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.,positive,low
+FB-01169,How many historical days of audit logs are retained on the Pro tier?,neutral,low
+FB-01170,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-01171,  looking for documentation on how to map custom webhook fields to slack notifications.  ,neutral,low
+FB-01172,  Broken OAuth callback URL when signing in with Microsoft Entra ID; returns `invalid_state`.  ,negative,bug_report
+FB-01173,can an admin restrict ticket queue permissions to read-only for external contractors?,neutral,low
+FB-01174,been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-01175,Loving the new Billing Portal! Everything feels noticeably faster since last week's update.,positive,low
+FB-01176,What time zone are the scheduled digest emails sent in by default?,neutral,low
+FB-01177,Unacceptable downtime during our product launch—if this isn't resolved in 30 minutes we are canceling our enterprise contract.,negative,high_escalation
+FB-01178,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-01179,It is frustrating that bulk CSV export still drops custom tags unless we select them manually.,negative,medium
+FB-01180,"Notifications are arriving 20 minutes late today, which is slowing down our triage queue.",negative,medium
+FB-01181,  Does the API rate limit reset every minute or on a rolling 60-second window?  ,neutral,low
+FB-01182,Shoutout to your support rep Carlos for walking me through API Keys in under five minutes.,positive,low
+FB-01183,Session timeouts happen way too frequently; I get logged out every hour while drafting notes.,negative,medium
+FB-01184,Looking for documentation on how to map custom webhook fields to Slack notifications.,neutral,low
+FB-01185,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-01186,API endpoint `/v2/reports` is returning HTTP 502 Bad Gateway on every GET request.,negative,bug_report
+FB-01187,CSV importer crashes with `UnicodeDecodeError` even on standard UTF-8 files.,negative,bug_report
+FB-01188,Our whole ops team switched over this month and adoption has been effortless.,positive,low
+FB-01189,Promo code `LAUNCH20` did not apply at checkout and we got billed the full non-discounted amount.,negative,billing_issue
+FB-01190,Fast response from customer care and clear documentation on Team Permissions. Five stars.,positive,low
+FB-01191,Been using the platform for six months now and uptime has been rock solid.,positive,low
+FB-01192,  The Team Permissions search bar takes 8 to 10 seconds to return results whenever we filter by date.  ,negative,medium
+FB-01193,Memory leak in the desktop client—RAM spikes to 4GB after leaving Webhook Builder open for an hour.,negative,bug_report
+FB-01194,Is there a keyboard shortcut to archive multiple items at once in Analytics Dashboard?,neutral,low
+FB-01195,  Just upgraded our workspace seats; checkout was smooth and features unlocked immediately.  ,positive,low
+FB-01196,Our invoice shows seats for 25 users even though we removed 8 inactive members last cycle.,negative,billing_issue
+FB-01197,The dark mode contrast update looks crisp and makes late-night triage way easier.,positive,low
+FB-01198,Great improvements on the mobile layout—much easier to review tickets on the go.,positive,low
+FB-01199,"Pagination breaks when sorting Team Permissions by priority, forcing us to refresh the page!!",negative,medium
+FB-01200,"Not mad, just need to know why invoice #9021 has an extra $120 line item attached.",neutral,billing_issue

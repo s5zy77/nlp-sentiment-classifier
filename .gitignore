@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Serialized model artifacts
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+# Generated reports (optional to track, ignore temp outputs)
+*.log
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
